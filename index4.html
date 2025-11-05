@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+    <div class="box0">
+        <input type="text" placeholder="Search" class="search">
+        <button class="addbtn">+ Add new user</button>
+    </div><br><br>
+    <div class="box1">
+    <dialog class="addialog">
+        <form class="addform">
+            <input type="text" placeholder="Enter id" name="addid">
+            <input type="text" placeholder="Enter name" name="addname">
+            <input type="text" placeholder="Enter img" name="addimg">
+            <input type="text" placeholder="Enter age" name="addage">
+            <input type="text" placeholder="Enter phone" name="addphone">
+            <input type="text" placeholder="Enter email" name="addemail">
+            <input type="text" placeholder="Enter company" name="addcompany">
+            <button class="addbtn1">Add</button>
+            <button type="button" class="closebtn">Close</button>
+        </form>
+    </dialog>
+    </div>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>age</th>
+                <th>phone</th>
+                <th>email</th>
+                <th>company</th>
+                <th>action</th>
+            </tr>
+        </thead>
+        <tbody class="box"></tbody>
+    </table>
+    <script src="main4.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "admin",
+      "img": "https://avatars.mds.yandex.net/i?id=44ea903732525bafef17f89f82b94c625203a2e9-12314646-images-thumbs&n=13",
+      "email": "@gmail.com",
+      "phone": "1234567890"
+    },
+    {
+      "id": "2",
+      "name": "user",
+      "img": "https://avatars.mds.yandex.net/i?id=c0970bc8c2aa4dc50fc23f550892f780bc9fa27a-9181286-images-thumbs&n=13",
+      "email": "@gmail.com",
+      "phone": "1234567890"
+    },
+    {
+      "id": "3",
+      "name": "worker",
+      "img": "https://avatars.mds.yandex.net/i?id=b982a6f6ffd05637894a28a403e8ddd4f94ef29d-5235518-images-thumbs&n=13",
+      "email": "@gmail.com",
+      "phone": "1234567890"
+    },
+    {
+      "id": "4",
+      "name": "worker",
+      "img": "https://avatars.mds.yandex.net/i?id=44ea903732525bafef17f89f82b94c625203a2e9-12314646-images-thumbs&n=13",
+      "email": "@gmail.com",
+      "phone": "1234567890"
+    }
+  ],
+  "users2": [
+    {
+      "id": "1",
+      "name": "admin",
+      "img": "https://avatars.mds.yandex.net/i?id=44ea903732525bafef17f89f82b94c625203a2e9-12314646-images-thumbs&n=13",
+      "age": "28",
+      "phone": "1234567890",
+      "email": "@gmail.com",
+      "company": "Google"
+    },
+    {
+      "id": "2",
+      "name": "user",
+      "img": "https://avatars.mds.yandex.net/i?id=c0970bc8c2aa4dc50fc23f550892f780bc9fa27a-9181286-images-thumbs&n=13",
+      "age": "24",
+      "phone": "1234567890",
+      "email": "@gmail.com",
+      "company": "Google"
+    },
+    {
+      "id": "3",
+      "name": "worker",
+      "img": "https://avatars.mds.yandex.net/i?id=b982a6f6ffd05637894a28a403e8ddd4f94ef29d-5235518-images-thumbs&n=13",
+      "age": "20",
+      "phone": "1234567890",
+      "email": "@gmail.com",
+      "company": "Google"
+    },
+    {
+      "id": "4",
+      "name": "Hacker",
+      "img": "https://avatars.mds.yandex.net/i?id=e7a3391ed14df2868826de65183d6ad01c3b4d75-4765406-images-thumbs&n=13",
+      "age": "32",
+      "phone": "672",
+      "email": "unknown@outlook.com",
+      "company": "unknow"
+    }
+  ],
+  "users3": [
+    {
+      "id": "1",
+      "name": "admin",
+      "img": "https://avatars.mds.yandex.net/i?id=44ea903732525bafef17f89f82b94c625203a2e9-12314646-images-thumbs&n=13",
+      "age": "28",
+      "phone": "1234567890",
+      "email": "@gmail.com",
+      "company": "Google"
+    },
+    {
+      "id": "2",
+      "name": "user",
+      "img": "https://avatars.mds.yandex.net/i?id=c0970bc8c2aa4dc50fc23f550892f780bc9fa27a-9181286-images-thumbs&n=13",
+      "age": "24",
+      "phone": "1234567890",
+      "email": "@gmail.com",
+      "company": "Google"
+    },
+    {
+      "id": "4",
+      "name": "User",
+      "img": "https://avatars.mds.yandex.net/i?id=e7a3391ed14df2868826de65183d6ad01c3b4d75-4765406-images-thumbs&n=13",
+      "phone": "0000000000",
+      "email": "unknown@outlook.com"
+    },
+    {
+      "id": "1",
+      "name": "Hacker",
+      "img": "https://avatars.mds.yandex.net/i?id=e7a3391ed14df2868826de65183d6ad01c3b4d75-4765406-images-thumbs&n=13",
+      "phone": "672",
+      "email": "unknown@outlook.com"
+    }
+  ],
+  "users4": [
+    {
+      "id": "2",
+      "name": "John Jonson",
+      "img": "https://avatars.mds.yandex.net/i?id=c0970bc8c2aa4dc50fc23f550892f780bc9fa27a-9181286-images-thumbs&n=13",
+      "job": "Product Design Track",
+      "info": "I choose product design because i love seeing beautiful interfaces and to be able to solve user’s problems."
+    },
+    {
+      "id": "3",
+      "name": "John Jons",
+      "img": "https://avatars.mds.yandex.net/i?id=b982a6f6ffd05637894a28a403e8ddd4f94ef29d-5235518-images-thumbs&n=13",
+      "job": "Product Design Track",
+      "info": "I choose product design because i love seeing beautiful interfaces and to be able to solve user’s problems."
+    },
+    {
+      "id": "4",
+      "name": "John Jons",
+      "img": "https://avatars.mds.yandex.net/i?id=e7a3391ed14df2868826de65183d6ad01c3b4d75-4765406-images-thumbs&n=13",
+      "job": "Product Design Track",
+      "info": "I choose product design because i love seeing beautiful interfaces and to be able to solve user’s problems."
+    }
+  ],
+  "product": [
+    {
+      "id": "2",
+      "name": "Snickers Off-White <br> 2024",
+      "img": "./img.png",
+      "price": "$38.00"
+    },
+    {
+      "id": "3",
+      "name": "Snickers Off-White <br> 2024",
+      "img": "./img.png",
+      "price": "$38.00"
+    },
+    {
+      "id": "1",
+      "name": "Snickers Off-White <br> 2024",
+      "img": "./img.png",
+      "price": "$38.00"
+    }
+  ]
+}
